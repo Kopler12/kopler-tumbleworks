@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEWORKS — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <span class="logo">🧱</span>
+    <div>
+      <h1>TUMBLEWORKS</h1>
+      <p class="tagline">Physics Sandbox — build it, break it, launch it</p>
+    </div>
+  </div>
+  <div class="hud">
+    <div class="hud-box"><span class="hud-label">Scene</span><span id="hud-scene">Tower Siege</span></div>
+    <div class="hud-box"><span class="hud-label">Score</span><span id="hud-score">0</span></div>
+    <div class="hud-box"><span class="hud-label">Parts</span><span id="hud-parts">0</span></div>
+    <div class="hud-box"><span class="hud-label">Time</span><span id="hud-time">0.0s</span></div>
+  </div>
+</header>
+
+<div id="scene-bar-wrap">
+  <div id="scene-bar" role="tablist" aria-label="Scenes"></div>
+  <div id="goal-bar"><span id="hud-goal">Knock the tower down!</span></div>
+</div>
+
+<main id="layout">
+  <aside id="toolbar" aria-label="Build tools"></aside>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="banner" class="hidden">★ CHALLENGE COMPLETE ★</div>
+    <div id="hint-bar">Beam — Drag to draw a wooden beam</div>
+  </div>
+</main>
+
+<footer id="controls">
+  <button id="btn-vehicle">🏎️ Spawn Vehicle</button>
+  <button id="btn-gravity">🌍 Gravity: Down</button>
+  <button id="btn-snap">▦ Snap: ON</button>
+  <button id="btn-pause">⏸ Pause</button>
+  <button id="btn-mute">🔊 Sound</button>
+  <button id="btn-clear">↺ Reset Scene</button>
+  <span class="keys">R rotate · Space pause · G snap · C reset · 1–9 tools · Right-click delete</span>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+/* TUMBLEWORKS — style.css: toolbar + HUD styling for the physics sandbox. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #1d2733;
+  color: #eef2f6;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+#topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 16px;
+  background: linear-gradient(90deg, #243447, #2e4a66);
+  border-bottom: 3px solid #e8b23a;
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.logo { font-size: 34px; }
+.brand h1 {
+  font-size: 26px; letter-spacing: 3px; font-weight: 900;
+  color: #ffd45e; text-shadow: 0 2px 0 rgba(0,0,0,.4);
+}
+.tagline { font-size: 12px; color: #bcd3e8; letter-spacing: .4px; }
+.hud { display: flex; gap: 10px; }
+.hud-box {
+  background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.15);
+  border-radius: 8px; padding: 6px 12px; min-width: 92px; text-align: center;
+}
+.hud-label { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #9fb6cc; }
+#hud-scene, #hud-score, #hud-parts, #hud-time { font-size: 17px; font-weight: 800; color: #fff; }
+#scene-bar-wrap {
+  display: flex; align-items: center; gap: 12px;
+  padding: 6px 14px; background: #22303f; border-bottom: 1px solid #38506a;
+}
+#scene-bar { display: flex; gap: 8px; }
+#scene-bar button {
+  background: #31465c; color: #dce8f2; border: 1px solid #4a647f;
+  border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: 13px; cursor: pointer;
+}
+#scene-bar button:hover { background: #3d5a76; }
+#scene-bar button.active { background: #e8b23a; color: #231a05; border-color: #ffd45e; }
+#goal-bar { font-size: 13px; color: #ffe9a8; font-weight: 600; }
+#layout { flex: 1; display: flex; min-height: 0; }
+#toolbar {
+  width: 118px; flex-shrink: 0;
+  background: #243447; border-right: 1px solid #38506a;
+  padding: 10px 8px; display: flex; flex-direction: column; gap: 7px;
+  overflow-y: auto;
+}
+#toolbar button {
+  display: flex; align-items: center; gap: 8px;
+  background: #31465c; color: #eef2f6; border: 2px solid transparent;
+  border-radius: 9px; padding: 8px 9px; font-size: 13px; font-weight: 700;
+  cursor: pointer; text-align: left;
+}
+#toolbar button:hover { background: #3d5a76; }
+#toolbar button.active { background: #e8b23a; color: #231a05; border-color: #ffd45e; }
+#toolbar .ico { font-size: 17px; width: 22px; text-align: center; }
+#stage { flex: 1; position: relative; min-width: 0; background: #0e141b; display: flex; align-items: center; justify-content: center; }
+#game { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; box-shadow: 0 0 0 1px #38506a, 0 12px 40px rgba(0,0,0,.5); }
+#banner {
+  position: absolute; top: 14px; left: 50%; transform: translateX(-50%);
+  background: linear-gradient(90deg, #ffd45e, #ff9a3c); color: #231a05;
+  font-weight: 900; font-size: 19px; letter-spacing: 1px;
+  padding: 10px 22px; border-radius: 999px; box-shadow: 0 6px 24px rgba(0,0,0,.5);
+  animation: pop .35s ease-out; white-space: nowrap; z-index: 5;
+}
+@keyframes pop { from { transform: translateX(-50%) scale(.7); opacity: 0; } to { transform: translateX(-50%) scale(1); opacity: 1; } }
+.hidden { display: none !important; }
+#hint-bar {
+  position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+  background: rgba(0,0,0,.55); color: #fff; font-size: 13px; font-weight: 600;
+  padding: 6px 14px; border-radius: 999px; white-space: nowrap;
+}
+#controls {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 8px 14px; background: #22303f; border-top: 1px solid #38506a;
+}
+#controls button {
+  background: #31465c; color: #eef2f6; border: 1px solid #4a647f;
+  border-radius: 8px; padding: 7px 12px; font-weight: 700; font-size: 13px; cursor: pointer;
+}
+#controls button:hover { background: #3d5a76; }
+.keys { margin-left: auto; font-size: 12px; color: #9fb6cc; }
